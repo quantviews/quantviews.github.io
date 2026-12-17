@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 302" font-family="Arial,sans-serif" fill="#222C32">
+  <title>Импорт российского угля во Вьетнам за январь–ноябрь, млн тонн</title>
+  <rect width="560" height="302" fill="#f3f7f6"/>
+  <text x="34" y="52" font-weight="bold" font-size="26">Российский уголь во Вьетнаме</text>
+  <text x="34" y="83" font-size="20" fill="#505E67">Импорт за январь–ноябрь, млн тонн</text>
+  <g font-size="23">
+    <text x="34" y="143">2025</text>
+    <text x="34" y="207">2026</text>
+    <rect x="106" y="115" width="174.57" height="39" fill="#859f9d"/>
+    <rect x="106" y="179" width="330" height="39" fill="#006c69"/>
+    <text x="293" y="143" font-weight="bold">6,11</text>
+    <text x="449" y="207" font-weight="bold">11,55</text>
+  </g>
+  <text x="34" y="264" font-size="18" fill="#505E67">Источник: таможенная служба Вьетнама</text>
+</svg>
