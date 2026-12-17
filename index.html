@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>quantviews - Марсель Салихов – quantviews</title>
+<title>Марсель Салихов | quantviews – quantviews</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -84,6 +84,28 @@ ul.task-list li input[type="checkbox"] {
 <script>
 
   window.document.addEventListener("DOMContentLoaded", function (_event) {
+    const listingTargetEl = window.document.querySelector('#listing-highlights .list');
+    if (!listingTargetEl) {
+      // No listing discovered, do not attach.
+      return; 
+    }
+
+    const options = {
+      valueNames: ['listing-project','listing-execute','listing-brand','listing-website','listing-format','listing-engines','listing-language','listing-title','listing-date','listing-author','listing-featured','listing-categories','listing-description','listing-image','listing-image-alt','listing-path','listing-outputHref','listing-date-modified','listing-filename','listing-file-modified','listing-reading-time','listing-word-count',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-date-modified-sort'] },{ data: ['listing-file-modified-sort'] },{ data: ['listing-reading-time-sort'] },{ data: ['listing-word-count-sort'] }],
+      
+      searchColumns: ["listing-project","listing-execute","listing-brand","listing-website","listing-format","listing-engines","listing-language","listing-title","listing-date","listing-author","listing-featured","listing-categories","listing-description","listing-image","listing-image-alt","listing-path","listing-outputHref","listing-date-modified","listing-filename","listing-file-modified","listing-reading-time","listing-word-count"],
+    };
+
+    window['quarto-listings'] = window['quarto-listings'] || {};
+    window['quarto-listings']['listing-highlights'] = new List('listing-highlights', options);
+
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  });
+  
+
+  window.document.addEventListener("DOMContentLoaded", function (_event) {
     const listingTargetEl = window.document.querySelector('#listing-recent-posts .list');
     if (!listingTargetEl) {
       // No listing discovered, do not attach.
@@ -91,10 +113,10 @@ ul.task-list li input[type="checkbox"] {
     }
 
     const options = {
-      valueNames: ['listing-date','listing-title',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-title-sort'] }],
-      page: 30,
+      valueNames: ['listing-project','listing-execute','listing-brand','listing-website','listing-format','listing-engines','listing-language','listing-title','listing-date','listing-author','listing-categories','listing-aliases','listing-path','listing-outputHref','listing-date-modified','listing-description','listing-filename','listing-file-modified','listing-reading-time','listing-word-count','listing-image','listing-image-alt','listing-subtitle',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-date-modified-sort'] },{ data: ['listing-file-modified-sort'] },{ data: ['listing-reading-time-sort'] },{ data: ['listing-word-count-sort'] }],
+      page: 25,
     pagination: { item: "<li class='page-item'><a class='page page-link' href='#'></a></li>" },
-      searchColumns: ["listing-date","listing-title","listing-author"],
+      searchColumns: ["listing-project","listing-execute","listing-brand","listing-website","listing-format","listing-engines","listing-language","listing-title","listing-date","listing-author","listing-categories","listing-aliases","listing-path","listing-outputHref","listing-date-modified","listing-description","listing-filename","listing-file-modified","listing-reading-time","listing-word-count","listing-image","listing-image-alt","listing-subtitle"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
@@ -139,12 +161,11 @@ window.Quarto = {
 </script>
 
 <link rel="stylesheet" href="styles.css">
-<meta property="og:title" content="quantviews - Марсель Салихов">
-<meta property="og:description" content="Экономика, данные, финансы и аналитические системы">
+<link rel="stylesheet" href="_front.css">
+<meta property="og:title" content="Марсель Салихов | quantviews">
 <meta property="og:image" content="https://quantviews.github.io/assets/img/salikhov-marcel-styled-picture.png">
 <meta property="og:site_name" content="quantviews">
-<meta name="twitter:title" content="quantviews - Марсель Салихов">
-<meta name="twitter:description" content="Экономика, данные, финансы и аналитические системы">
+<meta name="twitter:title" content="Марсель Салихов | quantviews">
 <meta name="twitter:image" content="https://quantviews.github.io/assets/img/salikhov-marcel-styled-picture.png">
 <meta name="twitter:card" content="summary_large_image">
 </head>
@@ -339,9 +360,32 @@ window.Quarto = {
 </button>
           <div class="collapse navbar-collapse" id="navbarCollapse">
             <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Аналитика</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-">    
+        <li>
+    <a class="dropdown-item" href="./posts.html">
+ <span class="dropdown-text">Блог</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./talks.html">
+ <span class="dropdown-text">Выступления</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./media.html">
+ <span class="dropdown-text">Комментарии в СМИ</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./notes.html">
+ <span class="dropdown-text">Технические заметки</span></a>
+  </li>  
+    </ul>
+  </li>
   <li class="nav-item">
-    <a class="nav-link" href="./posts.html"> 
-<span class="menu-text">Блог</span></a>
+    <a class="nav-link" href="./research.html"> 
+<span class="menu-text">Исследования</span></a>
   </li>  
   <li class="nav-item">
     <a class="nav-link" href="./projects.html"> 
@@ -350,18 +394,6 @@ window.Quarto = {
   <li class="nav-item">
     <a class="nav-link" href="./courses.html"> 
 <span class="menu-text">Преподавание</span></a>
-  </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="./talks.html"> 
-<span class="menu-text">Выступления</span></a>
-  </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="./media.html"> 
-<span class="menu-text">Комментарии</span></a>
-  </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="./notes.html"> 
-<span class="menu-text">Заметки</span></a>
   </li>  
   <li class="nav-item">
     <a class="nav-link" href="./about.html"> 
@@ -423,132 +455,97 @@ window.Quarto = {
 
 
 
-<div class="qv-hero">
-<div class="qv-hero-grid">
-<p><img src="assets/img/salikhov-marcel-original-picture.png" class="qv-portrait img-fluid" alt="Марсель Салихов"></p>
-<section id="марсель-салихов" class="level2 qv-hero-copy">
-<h2 class="anchored" data-anchor-id="марсель-салихов">Марсель Салихов</h2>
-<p>Экономика, данные, финансы и аналитические системы.</p>
-<div class="qv-hero-meta">
+<div class="qv-front">
+<div class="qv-intro">
+<div>
+<div class="qv-name" role="heading" aria-level="1">
+Марсель Салихов
+</div>
+<p><span class="qv-lead">Экономист и исследователь. Изучаю российскую экономику, энергетику и финансовые рынки. Создаю инструменты для работы с данными.</span></p>
 <p><span class="qv-meta-label">Работа</span> <a href="https://fief.ru/about/our-team/our-team_experts/salikhov-marsel-robertovich/">Институт энергетики и финансов</a> · <a href="https://www.hse.ru/org/persons/26780297/">НИУ ВШЭ</a></p>
-<p>Создатель <a href="https://rustata.ru">rustata.ru</a>: поиск по экономической статистике РФ.</p>
-<p>Пишу <a href="https://quantviews.github.io/quant-finance-book/">учебник по курсу «Количественные финансы»</a>.</p>
+<p>Создатель <a href="https://rustata.ru/">rustata.ru</a><br> Автор учебника <a href="https://quantviews.github.io/quant-finance-book/">«Количественные финансы»</a></p>
+<p><a href="./about.html">Об авторе</a>　<a href="https://t.me/quantviews">Telegram</a>　<a href="https://github.com/quantviews">GitHub</a>　<a href="mailto:marcel.salikhov@gmail.com">Email</a></p>
 </div>
-</section>
+<p><img src="assets/img/salikhov-marcel-original-picture.png" class="qv-portrait img-fluid" alt="Марсель Салихов"></p>
+</div>
+<section id="избранные-исследования" class="level2">
+<h2 class="anchored" data-anchor-id="избранные-исследования">Избранные исследования</h2>
+<div id="listing-highlights" class="quarto-listing quarto-listing-container-custom">
+<div class="list qv-features">
+<div class="qv-feature">
+<span class="qv-kicker">Энергетика и внешняя торговля</span>
+<h3 class="anchored">
+<a href="./notes/research/china-oil.html">Как изменились поставки нефти и нефтепродуктов в Китай</a>
+</h3>
+<p><a href="./notes/research/china-oil.html"><img src="./assets/charts/china.svg" alt="За девять месяцев 2026 года поставки нефти в Китай выросли на 18,3%, а нефтепродуктов снизились на 18,1% год к году."></a></p>
+</div>
+<div class="qv-feature">
+<span class="qv-kicker">Макроэкономика и статистика</span>
+<h3 class="anchored">
+<a href="./notes/research/debt-service.html">Сколько стоит обслуживание рублёвого долга России</a>
+</h3>
+<p><a href="./notes/research/debt-service.html"><img src="./assets/charts/debt.svg" alt="Расходы на обслуживание рублёвых госбумаг выросли с 2,16 трлн рублей в 2024 году до оценочных 3,59 трлн в 2026 году."></a></p>
 </div>
 </div>
-<section id="разделы" class="level2">
-<h2 class="anchored" data-anchor-id="разделы">Разделы</h2>
-<div class="qv-card-grid">
-<section id="блог" class="level3 qv-card">
-<h3 class="anchored" data-anchor-id="блог"><a href="./posts.html">Блог</a></h3>
-<p>Короткие аналитические заметки по экономике, рынкам, данным и технологиям.</p>
-</section>
-<section id="проекты" class="level3 qv-card">
-<h3 class="anchored" data-anchor-id="проекты"><a href="./projects.html">Проекты</a></h3>
-<p>Количественные модели ИЭФ, rustata.ru, внешнеторговая статистика МГИМО и BI-инфраструктура.</p>
-</section>
-<section id="преподавание" class="level3 qv-card">
-<h3 class="anchored" data-anchor-id="преподавание"><a href="./courses.html">Преподавание</a></h3>
-<p>Курсы в ВШЭ, ВШМ СПбГУ и МГИМО, конспекты и учебные материалы.</p>
-</section>
-<section id="выступления" class="level3 qv-card">
-<h3 class="anchored" data-anchor-id="выступления"><a href="./talks.html">Выступления</a></h3>
-<p>Конференции, академические семинары и презентации по экономике, энергетике и финансам.</p>
-</section>
-<section id="комментарии-в-сми" class="level3 qv-card">
-<h3 class="anchored" data-anchor-id="комментарии-в-сми"><a href="./media.html">Комментарии в СМИ</a></h3>
-<p>Экспертные комментарии и интервью для деловых изданий и медиа.</p>
-</section>
-<section id="технические-заметки" class="level3 qv-card">
-<h3 class="anchored" data-anchor-id="технические-заметки"><a href="./notes.html">Технические заметки</a></h3>
-<p>Практические заметки по R, Python, BI, DuckDB, Shiny, Docker.</p>
-</section>
-</div>
-</section>
-<section id="темы" class="level2">
-<h2 class="anchored" data-anchor-id="темы">Темы</h2>
-<p><a href="posts.html#category=макроэкономика" class="qv-badge">Макроэкономика</a> <a href="posts.html#category=энергетика" class="qv-badge">Энергетика</a> <a href="posts.html#category=финансы" class="qv-badge">Финансы</a> <a href="posts.html#category=статистика" class="qv-badge">Статистика</a> <a href="posts.html#category=обработка данных" class="qv-badge">Обработка данных</a> <a href="posts.html#category=визуализация" class="qv-badge">Визуализация</a> <a href="posts.html#category=инструменты" class="qv-badge">Инструменты</a> <a href="posts.html#category=R" class="qv-badge">R</a></p>
-<p><a href="./posts.html">Все рубрики →</a></p>
-</section>
-<section id="последние-публикации" class="level2">
-<h2 class="anchored" data-anchor-id="последние-публикации">Последние публикации</h2>
-<div id="listing-recent-posts" class="quarto-listing quarto-listing-container-table">
-<table class="quarto-listing-table table">
-<thead>
-<tr>
-
-<th>
-Дата
-</th>
-
-<th>
-Заголовок
-</th>
-
-</tr>
-</thead>
-<tbody class="list">
-
-<tr data-index="0" data-categories="cXVhcnRvJTJDJUQwJUI4JUQwJUJEJUQxJTgxJUQxJTgyJUQxJTgwJUQxJTgzJUQwJUJDJUQwJUI1JUQwJUJEJUQxJTgyJUQxJThCJTJDJUQwJUJFJUQwJUIxJUQxJTgwJUQwJUIwJUQwJUIxJUQwJUJFJUQxJTgyJUQwJUJBJUQwJUIwJTIwJUQwJUI0JUQwJUIwJUQwJUJEJUQwJUJEJUQxJThCJUQxJTg1" data-listing-date-sort="1777939200000" data-listing-file-modified-sort="1796797684978" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="5" data-listing-word-count-sort="881" data-listing-title-sort="Про этот сайт: зачем он и как устроен" data-listing-filename-sort="index.qmd">
-<td>
-<span class="listing-date">5 мая 2026</span>
-</td>
-<td>
-<a href="./posts/2026-05-05-first-post/index.html" class="title listing-title">Про этот сайт: зачем он и как устроен</a>
-</td>
-
-</tr>
-
-<tr data-index="1" data-categories="JUQwJTlDJUQwJUJFJUQxJTgxJUQwJUJBJUQwJUIyJUQwJUIwJTJDJUQwJUIzJUQxJTgwJUQwJUIwJUQxJTg0JUQwJUI4JUQwJUJBJUQwJUI4JTJDJUQwJUJGJUQwJUI1JUQwJUJEJUQxJTgxJUQwJUI4JUQwJUI4" data-listing-date-sort="1533686400000" data-listing-file-modified-sort="1796797684978" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="6" data-listing-word-count-sort="1165" data-listing-title-sort="Ожидаемая продолжительность жизни: какова моя вероятность дожить до возраста X?" data-listing-filename-sort="index.qmd">
-<td>
-<span class="listing-date">8 августа 2018</span>
-</td>
-<td>
-<a href="./posts/2018-08-08-ozhidaemaya-prodolzhitelnost-zhizni-kakova-moya-veroyatnost/index.html" class="title listing-title">Ожидаемая продолжительность жизни: какова моя вероятность дожить до возраста X?</a>
-</td>
-
-</tr>
-
-<tr data-index="2" data-categories="bm93Y2FzdCUyQ1IlMkMlRDAlQjIlRDAlQjIlRDAlQkYlMkMlRDAlQkMlRDAlQjAlRDAlQkElRDElODAlRDAlQkUlRDElOEQlRDAlQkElRDAlQkUlRDAlQkQlRDAlQkUlRDAlQkMlRDAlQjglRDAlQkElRDAlQjA=" data-listing-date-sort="1519257600000" data-listing-file-modified-sort="1796797684977" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="5" data-listing-word-count-sort="896" data-listing-title-sort="Nowcast российского ВВП или как следить за тем, что происходит в экономике" data-listing-filename-sort="index.qmd">
-<td>
-<span class="listing-date">22 февраля 2018</span>
-</td>
-<td>
-<a href="./posts/2018-02-22-nowcast-rossiyskogo-vvp-ili-kak-sledit-za-tem-chto-proi/index.html" class="title listing-title">Nowcast российского ВВП или как следить за тем, что происходит в экономике</a>
-</td>
-
-</tr>
-
-<tr data-index="3" data-categories="JUQwJUJBJUQxJTgzJUQxJTgwJUQxJTgxJTJDJUQwJUJDJUQwJUIwJUQwJUJBJUQxJTgwJUQwJUJFJUQxJThEJUQwJUJBJUQwJUJFJUQwJUJEJUQwJUJFJUQwJUJDJUQwJUI4JUQwJUJBJUQwJUIwJTJDJUQxJTgwJUQxJTgzJUQwJUIxJUQwJUJCJUQxJThD" data-listing-date-sort="1516838400000" data-listing-file-modified-sort="1796797684975" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="373" data-listing-title-sort="Почему BEER - это не про пиво, а про 'справедливый' курс валюты" data-listing-filename-sort="index.qmd">
-<td>
-<span class="listing-date">25 января 2018</span>
-</td>
-<td>
-<a href="./posts/2018-01-25-pochemu-beer-eto-ne-pro-pivo-a-pro-spravedlivyy-kurs-val/index.html" class="title listing-title">Почему BEER - это не про пиво, а про ‘справедливый’ курс валюты</a>
-</td>
-
-</tr>
-
-<tr data-index="4" data-categories="JUQwJUI4JUQwJUJEJUQxJTg0JUQwJUJCJUQxJThGJUQxJTg2JUQwJUI4JUQxJThGJTJDJUQwJUJDJUQwJUIwJUQwJUJBJUQxJTgwJUQwJUJFJUQxJThEJUQwJUJBJUQwJUJFJUQwJUJEJUQwJUJFJUQwJUJDJUQwJUI4JUQwJUJBJUQwJUIw" data-listing-date-sort="1488499200000" data-listing-file-modified-sort="1796797684975" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="6" data-listing-word-count-sort="1167" data-listing-title-sort="Почему нам кажется, что цены растут быстрее инфляции?" data-listing-filename-sort="index.qmd">
-<td>
-<span class="listing-date">3 марта 2017</span>
-</td>
-<td>
-<a href="./posts/2017-03-03-pochemu-nam-kazhetsya-chto-ceny-rastut-bystree-inflyacii/index.html" class="title listing-title">Почему нам кажется, что цены растут быстрее инфляции?</a>
-</td>
-
-</tr>
-
-</tbody>
-</table>
 <div class="listing-no-matching d-none">Нет подходящих элементов</div>
 </div>
-<p><a href="./posts.html">Все публикации →</a></p>
-
-
-
+<p><a href="./research.html">Все исследования →</a></p>
 </section>
+<section id="последние-материалы" class="level2">
+<h2 class="anchored" data-anchor-id="последние-материалы">Последние материалы</h2>
+<div id="listing-recent-posts" class="quarto-listing quarto-listing-container-custom">
+<div class="list qv-list">
+<div class="qv-row">
+<p><span class="listing-date">3 дек. 2026</span> <a class="listing-title" href="./talks/2026-12-03-hse-beyond-public-debt.html">За пределами госдолга: энергетические шоки и скрытые бюджетные риски в Евразии</a> <span>Доклад</span></p>
+</div>
+<div class="qv-row">
+<p><span class="listing-date">12 нояб. 2026</span> <a class="listing-title" href="./talks/2026-11-12-urfu-neftegaz.html">Экспорт нефти и газа из России: ограничения роста и последствия для инвестиций в регионах</a> <span>Доклад</span></p>
+</div>
+<div class="qv-row">
+<p><span class="listing-date">14 окт. 2026</span> <a class="listing-title" href="./talks/2026-10-14-hse-eksport-nefti-gaza-2035.html">Российский экспорт нефти и газа до 2035 года</a> <span>Доклад</span></p>
+</div>
+<div class="qv-row">
+<p><span class="listing-date">13 окт. 2026</span> <a class="listing-title" href="./talks/2026-10-13-rudn-gazovaya-vzaimozavisimost.html">Газовая взаимозависимость: новые маршруты, прежние уязвимости</a> <span>Доклад</span></p>
+</div>
+<div class="qv-row">
+<p><span class="listing-date">17 сент. 2026</span> <a class="listing-title" href="./talks/2026-09-17-disput-club-opec.html">Будущее ОПЕК/ОПЕК+: что это значит для России?</a> <span>Доклад</span></p>
+</div>
+<div class="qv-row">
+<p><span class="listing-date">16 сент. 2026</span> <a class="listing-title" href="./media/2026-09-16-veb-rynok-i-mobilizaciya.html">Рынок и мобилизационное управление: почему важен баланс</a> <span>Комментарий</span></p>
+</div>
+</div>
+<div class="listing-no-matching d-none">Нет подходящих элементов</div>
+</div>
+<p><a href="./posts.html">Блог</a> · <a href="./talks.html">Выступления</a> · <a href="./media.html">Комментарии в СМИ</a> · <a href="./notes.html">Заметки</a></p>
+</section>
+<section id="данные-и-модели" class="level2">
+<h2 class="anchored" data-anchor-id="данные-и-модели">Данные и модели</h2>
+<div class="qv-tools">
+<section id="rustata" class="level3">
+<h3 class="anchored" data-anchor-id="rustata"><a href="https://rustata.ru/">Rustata</a></h3>
+<p>Российская экономическая статистика по регионам и отраслям с историей пересмотров.</p>
+</section>
+<section id="модели-иэф" class="level3">
+<h3 class="anchored" data-anchor-id="модели-иэф"><a href="./projects/models.html">Модели ИЭФ</a></h3>
+<p>Дневной ВВП, цены на нефть, рынок газа и факторы доходности акций.</p>
+</section>
+<section id="внешняя-торговля" class="level3">
+<h3 class="anchored" data-anchor-id="внешняя-торговля"><a href="./projects.html#trade">Внешняя торговля</a></h3>
+<p>Сопоставимые ряды и индексы физических объёмов торговли в проекте МГИМО.</p>
+</section>
+</div>
+<p><a href="./projects.html">Все проекты →</a></p>
+</section>
+<section id="книга-и-курсы" class="level2">
+<h2 class="anchored" data-anchor-id="книга-и-курсы">Книга и курсы</h2>
+<p><a href="https://quantviews.github.io/quant-finance-book/"><strong>Количественные финансы. Анализ финансовых данных на Python и R</strong></a></p>
+<p>Открытый учебник по курсу НИУ ВШЭ. 17 глав, 3 приложения и примеры расчётов.</p>
+<p><a href="./courses.html">Курсы и учебные материалы →</a></p>
+</section>
+</div>
+
+
+
 
 </main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">

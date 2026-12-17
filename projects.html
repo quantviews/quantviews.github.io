@@ -284,9 +284,32 @@ ul.task-list li input[type="checkbox"] {
 </button>
           <div class="collapse navbar-collapse" id="navbarCollapse">
             <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Аналитика</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-">    
+        <li>
+    <a class="dropdown-item" href="./posts.html">
+ <span class="dropdown-text">Блог</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./talks.html">
+ <span class="dropdown-text">Выступления</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./media.html">
+ <span class="dropdown-text">Комментарии в СМИ</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./notes.html">
+ <span class="dropdown-text">Технические заметки</span></a>
+  </li>  
+    </ul>
+  </li>
   <li class="nav-item">
-    <a class="nav-link" href="./posts.html"> 
-<span class="menu-text">Блог</span></a>
+    <a class="nav-link" href="./research.html"> 
+<span class="menu-text">Исследования</span></a>
   </li>  
   <li class="nav-item">
     <a class="nav-link active" href="./projects.html" aria-current="page"> 
@@ -295,18 +318,6 @@ ul.task-list li input[type="checkbox"] {
   <li class="nav-item">
     <a class="nav-link" href="./courses.html"> 
 <span class="menu-text">Преподавание</span></a>
-  </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="./talks.html"> 
-<span class="menu-text">Выступления</span></a>
-  </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="./media.html"> 
-<span class="menu-text">Комментарии</span></a>
-  </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="./notes.html"> 
-<span class="menu-text">Заметки</span></a>
   </li>  
   <li class="nav-item">
     <a class="nav-link" href="./about.html"> 
@@ -403,8 +414,8 @@ ul.task-list li input[type="checkbox"] {
 <p><a href="https://rustata.ru">rustata.ru</a> · <span class="qv-status">Работает</span></p>
 </div>
 </section>
-<section id="статистика-внешней-торговли-мгимо" class="level3 qv-project-card">
-<h3 class="anchored" data-anchor-id="статистика-внешней-торговли-мгимо">Статистика внешней торговли (МГИМО)</h3>
+<section id="trade" class="level3 qv-project-card">
+<h3 class="anchored" data-anchor-id="trade">Статистика внешней торговли (МГИМО)</h3>
 <p>Актуальная статистика внешней торговли в одном месте. Данные приходят из разных источников, живут в разных классификациях и постоянно пересматриваются задним числом - собрать из них сопоставимый ряд вручную стоит дороже, чем проанализировать.</p>
 <p>Проект сводит источники в единую модель, ведёт учёт пересмотров, считает индексы физических объёмов и отдаёт результат аналитикам: витринами для тех, кто работает мышкой, и API для тех, кто работает кодом.</p>
 <div class="qv-project-meta">
