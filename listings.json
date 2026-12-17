@@ -71,6 +71,7 @@
     "items": [
       "/notes/research/china-oil.html",
       "/notes/research/debt-service.html",
+      "/notes/newsletter/001-vietnam.html",
       "/notes/research/vietnam-energy.html",
       "/talks/2026-12-16-hanoi-vietnam.html",
       "/talks/2026-12-03-hse-beyond-public-debt.html",
@@ -150,6 +151,12 @@
       "/posts/2012-05-02-nechetkoe-sravnenie-strok-fuzzy-string-match-v-excel-s-p/index.html",
       "/posts/2012-04-26-makros-excel-dlya-preobrazovaniya-tablic-v-vid-prigodnyy/index.html",
       "/posts/2012-04-25-kazhdyy-iz-nas-mozhet-prognozirovat-kurs-rublya-luchshe-chem/index.html"
+    ]
+  },
+  {
+    "listing": "/newsletter.html",
+    "items": [
+      "/notes/newsletter/001-vietnam.html"
     ]
   },
   {

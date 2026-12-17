@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss  xmlns:atom="http://www.w3.org/2005/Atom" 
+      xmlns:media="http://search.yahoo.com/mrss/" 
+      xmlns:content="http://purl.org/rss/1.0/modules/content/" 
+      xmlns:dc="http://purl.org/dc/elements/1.1/" 
+      version="2.0">
+<channel>
+<title>quantviews</title>
+<link>https://quantviews.github.io/newsletter.html</link>
+<atom:link href="https://quantviews.github.io/newsletter.xml" rel="self" type="application/rss+xml"/>
+<description>Авторская рассылка Марселя Салихова об экономике, энергетике и финансах.</description>
+<generator>quarto-1.11.9</generator>
+<lastBuildDate>Thu, 17 Dec 2026 00:00:00 GMT</lastBuildDate>
+<item>
+  <title>Что Вьетнам покупает у России</title>
+  <dc:creator>Марсель Салихов</dc:creator>
+  <link>https://quantviews.github.io/notes/newsletter/001-vietnam.html</link>
+  <description><![CDATA[ Вьетнам увеличил импорт из России на 713 млн долларов. На один только уголь он потратил на 739 млн долларов больше. Как это получилось? ]]></description>
+  <category>Рассылка</category>
+  <category>Энергетика и внешняя торговля</category>
+  <guid>https://quantviews.github.io/notes/newsletter/001-vietnam.html</guid>
+  <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+</item>
+</channel>
+</rss>
