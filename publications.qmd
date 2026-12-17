@@ -1,0 +1,26 @@
+---
+title: "Научные публикации"
+css: _front.css
+resources:
+  - assets/salikhov.bib
+filters:
+  - _bibliography.lua
+---
+
+::: {.qv-front}
+[Статьи](#articles) · [Книги и главы](#books) · [Скачать BibTeX](assets/salikhov.bib)
+
+[ORCID 0000-0002-7489-3230](https://orcid.org/0000-0002-7489-3230) · [Профиль НИУ ВШЭ](https://www.hse.ru/org/persons/26780297/) · SPIN РИНЦ 9493-3066
+
+## Статьи {#articles}
+
+::: {#journal-items}
+:::
+
+## Книги и главы {#books}
+
+::: {#book-items}
+:::
+
+[Исследовательские заметки](research.qmd) · [Выступления](talks.qmd) · [Учебник](projects/quant-finance.qmd)
+:::

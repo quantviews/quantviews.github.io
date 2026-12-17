@@ -11,7 +11,7 @@ page-layout: full
 ## Учебник {.qv-section-label}
 
 ::: {.qv-project-card}
-### Количественные финансы
+### [Количественные финансы](projects/quant-finance.qmd)
 
 Открытый учебник на основе курса НИУ ВШЭ. Анализ финансовых данных на Python и R.
 

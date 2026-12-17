@@ -37,3 +37,7 @@
   .qv-row a {grid-column:1/-1;grid-row:2;}
   .qv-row span:last-child {text-align:left;}
 }
+.qv-citation {margin:1.55rem 0; overflow-wrap:anywhere; scroll-margin-top:6rem;}
+.qv-citation p, .qv-citation details {margin:.18rem 0; font-size:.91rem; line-height:1.45;}
+.qv-citation strong {font-size:1.04rem;}
+.qv-citation summary {color:var(--accent); cursor:pointer;}
