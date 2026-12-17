@@ -1,0 +1,14 @@
+<div class="list qv-list">
+<% for (const item of items) {
+  const tags = item.categories || [];
+  const label = tags.includes('Исследование') ? 'Исследование' :
+    tags.includes('talk') ? 'Доклад' : tags.includes('media') ? 'Комментарий' :
+    tags.includes('Заметка') ? 'Заметка' : 'Блог';
+%>
+<div class="qv-row">
+<span class="listing-date"><%= item.date %></span>
+<a class="listing-title" href="<%= item.path %>"><%= item.title %></a>
+<span><%= label %></span>
+</div>
+<% } %>
+</div>

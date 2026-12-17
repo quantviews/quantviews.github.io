@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 202" font-family="Open Sans,Arial,sans-serif" fill="#222C32" font-size="16">
+<title>Экспорт из России в Китай, январь–сентябрь 2026 г.</title>
+<rect width="480" height="202" fill="white"/>
+<text x="4" y="21" fill="#505E67">Экспорт из России в Китай, январь–сентябрь 2026 г.</text>
+<path d="M239 36V166" stroke="#505E67"/>
+<rect x="239" y="65" width="172" height="29" fill="#006C69"/>
+<rect x="69" y="113" width="170" height="29" fill="#C07A2C"/>
+<text x="226" y="86" text-anchor="end">Нефть</text>
+<text x="251" y="134">Нефтепродукты</text>
+<g font-weight="bold"><text x="418" y="86">+18,3%</text><text x="62" y="134" text-anchor="end">−18,1%</text></g>
+<text x="4" y="193" font-size="14" fill="#505E67">ИЭФ · Изменение к тому же периоду 2025 года</text>
+</svg>

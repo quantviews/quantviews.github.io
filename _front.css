@@ -1,0 +1,39 @@
+/* analytics-design consulting 2.1: accent, ink, muted and chart series */
+.qv-front { max-width: 1030px; margin: auto; color: #222c32; --accent: #006c69; }
+.qv-front a {color: var(--accent); text-decoration: none;}
+.qv-front a:hover, .qv-front a:focus-visible {text-decoration: underline;}
+.qv-front h2 {border: none; font-size: 1.48rem; font-weight: 700; margin: 2.5rem 0 1rem;}
+.qv-front h3 {margin: .4rem 0 .7rem; font-size: 1.17rem; line-height: 1.32;}
+.qv-intro, .qv-features, .qv-tools {display:grid; gap: 5%; grid-template-columns: repeat(2,minmax(0,1fr));}
+.qv-intro {grid-template-columns: 1fr auto; align-items:center; padding-top: 1rem;}
+.qv-name {font-size:clamp(2rem,4vw,3rem); font-weight:700; line-height:1.15; margin:0 0 .65rem; letter-spacing:-.04em;}
+.qv-intro p {margin: .32rem 0; font-size:.94rem;}
+.qv-intro .qv-portrait {width:clamp(130px,17vw,195px); height:auto; aspect-ratio:1;}
+.qv-intro .qv-meta-label {color:#505e67;}
+.qv-lead {display:block; font-size:1.13rem; line-height:1.52; max-width:59ch; margin-bottom:1rem;}
+.qv-intro div > p:last-child {margin-top: 1rem; font-weight:600;}
+.qv-kicker {font-size:.77rem; color:var(--accent); font-weight:700; letter-spacing:.06em; text-transform:uppercase;}
+.qv-feature h3 a,.qv-row a {color:#222c32; font-weight:650;}
+.qv-feature {display:flex; flex-direction:column;}
+.qv-feature p {margin:0;}
+.qv-feature p:last-child {margin-top:auto;}
+.qv-feature img {width:100%;}
+.qv-features {margin-bottom:1rem;}
+.qv-row {display:grid; grid-template-columns: 7rem 1fr 7rem; align-items:baseline; gap:1rem; padding:.52rem 0;}
+.qv-row span {font-size:.8rem; color:#505e67;}
+.qv-row > p {display:contents;}
+.qv-front h3 {overflow-wrap:anywhere;}
+.qv-front .listing-description {color:#505e67;}
+.qv-front #research-list {margin-bottom:0;}
+.qv-row span:last-child {text-align:right;}
+.qv-tools {grid-template-columns: repeat(3,minmax(0,1fr));}
+.qv-tools p {font-size:.93rem;}
+@media (max-width:760px) {
+  .qv-features,.qv-tools {grid-template-columns:1fr; gap:1rem;}
+  .qv-intro .qv-portrait {width:86px;}
+  .qv-intro {display:flex;flex-direction:column-reverse;align-items:flex-start;}
+  .qv-intro > p {margin:0 0 .6rem;}
+  .qv-row {grid-template-columns:auto 1fr;gap:.22rem .7rem;}
+  .qv-row a {grid-column:1/-1;grid-row:2;}
+  .qv-row span:last-child {text-align:left;}
+}

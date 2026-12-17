@@ -13,11 +13,10 @@ page-layout: full
 ::: {.qv-project-card}
 ### Количественные финансы
 
-Учебник на основе курса НИУ ВШЭ. Сейчас в работе - текст пишется и выкладывается
-по мере готовности.
+Открытый учебник на основе курса НИУ ВШЭ. Анализ финансовых данных на Python и R.
 
 ::: {.qv-project-meta}
-[Читать](https://quantviews.github.io/quant-finance-book/) · [Исходники](https://github.com/quantviews/quant-finance-book) · <span class="qv-status qv-status-wip">В работе</span>
+[Читать](https://quantviews.github.io/quant-finance-book/) · [Исходники](https://github.com/quantviews/quant-finance-book)
 :::
 :::
 

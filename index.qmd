@@ -1,94 +1,88 @@
 ---
-pagetitle: "quantviews - Марсель Салихов"
+pagetitle: "Марсель Салихов | quantviews"
 page-layout: full
+css: _front.css
 listing:
+  - id: highlights
+    contents: "notes/research/*.qmd"
+    include:
+      featured: true
+    template: _highlights.ejs
+    filter-ui: false
+    sort-ui: false
   - id: recent-posts
-    contents: posts
+    contents: [posts, talks, media, "notes/**/*.qmd", "!notes/index.qmd"]
     sort: "date desc"
-    type: table
-    max-items: 5
-    fields: [date, title]
-    date-format: "D MMMM YYYY"
+    exclude:
+      featured: true
+    max-items: 6
+    template: _recent.ejs
+    date-format: "D MMM YYYY"
     filter-ui: false
     sort-ui: false
 ---
 
-::: {.qv-hero}
-::: {.qv-hero-grid}
-![](assets/img/salikhov-marcel-original-picture.png){.qv-portrait fig-alt="Марсель Салихов"}
+::: {.qv-front}
+::: {.qv-intro}
+::: {}
+<div class="qv-name" role="heading" aria-level="1">Марсель Салихов</div>
 
-::: {.qv-hero-copy}
-## Марсель Салихов
+[Экономист и исследователь. Изучаю российскую экономику, энергетику и финансовые рынки. Создаю инструменты для работы с данными.]{.qv-lead}
 
-Экономика, данные, финансы и аналитические системы.
-
-::: {.qv-hero-meta}
 [Работа]{.qv-meta-label} [Институт энергетики и финансов](https://fief.ru/about/our-team/our-team_experts/salikhov-marsel-robertovich/) · [НИУ ВШЭ](https://www.hse.ru/org/persons/26780297/)
 
-Создатель [rustata.ru](https://rustata.ru): поиск по экономической статистике РФ.
+Создатель [rustata.ru](https://rustata.ru/)<br>
+Автор учебника [«Количественные финансы»](https://quantviews.github.io/quant-finance-book/)
 
-Пишу [учебник по курсу «Количественные финансы»](https://quantviews.github.io/quant-finance-book/).
-:::
-:::
-:::
+[Об авторе](about.qmd)　[Telegram](https://t.me/quantviews)　[GitHub](https://github.com/quantviews)　[Email](mailto:marcel.salikhov@gmail.com)
 :::
 
-## Разделы
-
-::: {.qv-card-grid}
-::: {.qv-card}
-### [Блог](posts.qmd)
-
-Короткие аналитические заметки по экономике, рынкам, данным и технологиям.
+![](assets/img/salikhov-marcel-original-picture.png){.qv-portrait fig-alt="Марсель Салихов"}
 :::
 
-::: {.qv-card}
-### [Проекты](projects.qmd)
+## Избранные исследования
 
-Количественные модели ИЭФ, rustata.ru, внешнеторговая статистика МГИМО и BI-инфраструктура.
+:::{#highlights}
 :::
 
-::: {.qv-card}
-### [Преподавание](courses.qmd)
+[Все исследования →](research.qmd)
 
-Курсы в ВШЭ, ВШМ СПбГУ и МГИМО, конспекты и учебные материалы.
-:::
-
-::: {.qv-card}
-### [Выступления](talks.qmd)
-
-Конференции, академические семинары и презентации по экономике, энергетике и финансам.
-:::
-
-::: {.qv-card}
-### [Комментарии в СМИ](media.qmd)
-
-Экспертные комментарии и интервью для деловых изданий и медиа.
-:::
-
-::: {.qv-card}
-### [Технические заметки](notes.qmd)
-
-Практические заметки по R, Python, BI, DuckDB, Shiny, Docker.
-:::
-:::
-
-## Темы
-
-[Макроэкономика](posts.html#category=%D0%BC%D0%B0%D0%BA%D1%80%D0%BE%D1%8D%D0%BA%D0%BE%D0%BD%D0%BE%D0%BC%D0%B8%D0%BA%D0%B0){.qv-badge}
-[Энергетика](posts.html#category=%D1%8D%D0%BD%D0%B5%D1%80%D0%B3%D0%B5%D1%82%D0%B8%D0%BA%D0%B0){.qv-badge}
-[Финансы](posts.html#category=%D1%84%D0%B8%D0%BD%D0%B0%D0%BD%D1%81%D1%8B){.qv-badge}
-[Статистика](posts.html#category=%D1%81%D1%82%D0%B0%D1%82%D0%B8%D1%81%D1%82%D0%B8%D0%BA%D0%B0){.qv-badge}
-[Обработка данных](posts.html#category=%D0%BE%D0%B1%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%BA%D0%B0%20%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85){.qv-badge}
-[Визуализация](posts.html#category=%D0%B2%D0%B8%D0%B7%D1%83%D0%B0%D0%BB%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F){.qv-badge}
-[Инструменты](posts.html#category=%D0%B8%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D1%8B){.qv-badge}
-[R](posts.html#category=R){.qv-badge}
-
-[Все рубрики →](posts.qmd)
-
-## Последние публикации
+## Последние материалы
 
 :::{#recent-posts}
 :::
 
-[Все публикации →](posts.qmd)
+[Блог](posts.qmd) · [Выступления](talks.qmd) · [Комментарии в СМИ](media.qmd) · [Заметки](notes.qmd)
+
+## Данные и модели
+
+::: {.qv-tools}
+::: {}
+### [Rustata](https://rustata.ru/)
+
+Российская экономическая статистика по регионам и отраслям с историей пересмотров.
+:::
+
+::: {}
+### [Модели ИЭФ](projects/models.qmd)
+
+Дневной ВВП, цены на нефть, рынок газа и факторы доходности акций.
+:::
+
+::: {}
+### [Внешняя торговля](projects.qmd#trade)
+
+Сопоставимые ряды и индексы физических объёмов торговли в проекте МГИМО.
+:::
+:::
+
+[Все проекты →](projects.qmd)
+
+## Книга и курсы
+
+[**Количественные финансы. Анализ финансовых данных на Python и R**](https://quantviews.github.io/quant-finance-book/)
+
+Открытый учебник по курсу НИУ ВШЭ. 17 глав, 3 приложения и примеры расчётов.
+
+[Курсы и учебные материалы →](courses.qmd)
+:::

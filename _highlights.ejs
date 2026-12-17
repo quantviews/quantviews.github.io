@@ -1,0 +1,9 @@
+<div class="list qv-features">
+<% for (const item of items) { %>
+<div class="qv-feature">
+<span class="qv-kicker"><%= item.categories[1] %></span>
+<h3><a href="<%= item.path %>"><%= item.title %></a></h3>
+<a href="<%= item.path %>"><img src="<%= item.image %>" alt="<%= item['image-alt'] %>"></a>
+</div>
+<% } %>
+</div>

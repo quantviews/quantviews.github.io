@@ -37,18 +37,22 @@ website:
   navbar:
     title: "quantviews"
     left:
-      - text: "Блог"
-        href: posts.qmd
+      - text: "Аналитика"
+        menu:
+          - text: "Блог"
+            href: posts.qmd
+          - text: "Выступления"
+            href: talks.qmd
+          - text: "Комментарии в СМИ"
+            href: media.qmd
+          - text: "Технические заметки"
+            href: notes.qmd
+      - text: "Исследования"
+        href: research.qmd
       - text: "Проекты"
         href: projects.qmd
       - text: "Преподавание"
         href: courses.qmd
-      - text: "Выступления"
-        href: talks.qmd
-      - text: "Комментарии"
-        href: media.qmd
-      - text: "Заметки"
-        href: notes.qmd
       - text: "Об авторе"
         href: about.qmd
     right:

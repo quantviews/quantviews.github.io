@@ -1,0 +1,37 @@
+---
+title: Исследования
+page-layout: full
+css: _front.css
+listing:
+  id: research-list
+  contents: "notes/research/*.qmd"
+  sort: "date desc"
+  type: default
+  fields: [date, title, description]
+  date-format: D MMMM YYYY
+  filter-ui: false
+  sort-ui: false
+---
+
+::: {.qv-front}
+Исследую, как цены на энергоносители влияют на государственные финансы, как меняются торговые потоки и что данные финансовых рынков говорят о поведении инвесторов.
+
+## Исследовательские заметки
+
+:::{#research-list}
+:::
+
+## Избранные научные публикации
+
+**[Энергополитика США после выборов президента: возможные последствия для сланцевой индустрии](https://isem.irk.ru/library/news/9556/)**<br>
+М. Р. Салихов, В. Курилов. «Энергетическая политика», 2020, № 12, с. 22–29. Ссылка на оглавление выпуска.
+
+**[Развитие международной торговли в национальных валютах и системы резервных валют](https://eabr.org/upload/iblock/c0d/n6_2010_full.pdf#page=26)**<br>
+М. Р. Салихов. «Евразийская экономическая интеграция», 2010, № 1 (6), с. 26–33.
+
+## Методы и данные
+
+[Деловой цикл и дневной ВВП](https://models.fief.ru/models.html#dailybc) · [Модели ИЭФ](projects/models.qmd) · [Российская статистика](https://rustata.ru/) · [Количественные финансы](https://quantviews.github.io/quant-finance-book/)
+
+[Все выступления и презентации →](talks.qmd)
+:::
