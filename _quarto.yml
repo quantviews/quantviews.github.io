@@ -39,6 +39,8 @@ website:
     left:
       - text: "Аналитика"
         menu:
+          - text: "Рассылка"
+            href: newsletter.qmd
           - text: "Блог"
             href: posts.qmd
           - text: "Выступления"
@@ -70,7 +72,7 @@ website:
         aria-label: "RSS"
 
   page-footer:
-    left: "© 2026 quantviews · [Данные и конфиденциальность](/privacy.html)"
+    left: "© 2026 quantviews · [Рассылка](/newsletter.html) · [Данные и конфиденциальность](/privacy.html)"
     center: "Экономика · Данные · Финансы · Аналитические системы"
     right:
       - icon: telegram

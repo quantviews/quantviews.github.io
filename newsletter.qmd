@@ -1,0 +1,34 @@
+---
+title: "Рассылка"
+description: "Авторская рассылка Марселя Салихова об экономике, энергетике и финансах."
+css: _front.css
+listing:
+  id: newsletter-archive
+  contents: "notes/newsletter/*.qmd"
+  sort: "date desc"
+  type: default
+  fields: [date, title, description]
+  date-format: D MMMM YYYY
+  filter-ui: false
+  sort-ui: false
+  feed:
+    title: "quantviews"
+    type: partial
+---
+
+::: {.qv-front}
+::: {.qv-newsletter}
+[**quantviews** · Марсель Салихов]{.qv-lead}
+
+Дважды в месяц выбираю один график и рассказываю, что за ним стоит. Пишу о российской экономике, внешней торговле, энергетике и финансовых рынках. В каждом выпуске даю ссылки на данные и расчёты.
+
+{{< include _subscribe.qmd >}}
+:::
+
+## Архив выпусков {#archive}
+
+Все письма можно прочитать здесь целиком без подписки.
+
+::: {#newsletter-archive}
+:::
+:::

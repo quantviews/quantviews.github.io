@@ -25,4 +25,4 @@ image-alt: "За девять месяцев 2026 года поставки не
 
 [Доклад в УрФУ, 12 ноября 2026 года](/talks/2026-11-12-urfu-neftegaz.qmd) · [Слайд 4, PDF](/assets/publications/2026-11-12-urfu-neftegaz.pdf#page=4)
 
-[Все исследования](/research.qmd)
+[Все исследования](/research.qmd) · [Рассылка quantviews](/newsletter.qmd)

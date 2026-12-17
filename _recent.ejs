@@ -1,7 +1,7 @@
 <div class="list qv-list">
 <% for (const item of items) {
   const tags = item.categories || [];
-  const label = tags.includes('Исследование') ? 'Исследование' :
+  const label = tags.includes('Рассылка') ? 'Рассылка' : tags.includes('Исследование') ? 'Исследование' :
     tags.includes('talk') ? 'Доклад' : tags.includes('media') ? 'Комментарий' :
     tags.includes('Заметка') ? 'Заметка' : 'Блог';
 %>

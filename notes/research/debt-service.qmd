@@ -25,4 +25,4 @@ image-alt: "Расходы на обслуживание рублёвых гос
 
 [Доклад в НИУ ВШЭ, 3 декабря 2026 года](/talks/2026-12-03-hse-beyond-public-debt.qmd) · [Слайд 7, PDF](/assets/publications/2026-12-03-hse-beyond-public-debt.pdf#page=7)
 
-[Все исследования](/research.qmd)
+[Все исследования](/research.qmd) · [Рассылка quantviews](/newsletter.qmd)

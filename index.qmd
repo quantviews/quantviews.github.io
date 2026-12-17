@@ -40,6 +40,10 @@ listing:
 ![](assets/img/salikhov-marcel-original-picture.png){.qv-portrait fig-alt="Марсель Салихов"}
 :::
 
+::: {.qv-subscribe}
+**Рассылка** · Дважды в месяц пишу об экономике, энергетике и финансах. [Архив выпусков →](newsletter.qmd)
+:::
+
 ## Избранные исследования
 
 :::{#highlights}

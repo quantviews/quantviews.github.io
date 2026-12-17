@@ -41,3 +41,7 @@
 .qv-citation p, .qv-citation details {margin:.18rem 0; font-size:.91rem; line-height:1.45;}
 .qv-citation strong {font-size:1.04rem;}
 .qv-citation summary {color:var(--accent); cursor:pointer;}
+.qv-subscribe {margin-top:1.75rem; font-size:.96rem; line-height:1.55;}
+.qv-subscribe a:last-child {white-space:nowrap; font-weight:600;}
+.qv-front .qv-newsletter {max-width:65ch;}
+.qv-front .qv-newsletter a {text-decoration:underline; text-underline-offset:.18em;}
