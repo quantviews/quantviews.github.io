@@ -8,9 +8,11 @@ filters:
 ---
 
 ::: {.qv-front}
-[Статьи](#articles) · [Книги и главы](#books) · [Скачать BibTeX](assets/salikhov.bib)
+[Статьи](#articles) · [Книги и главы](#books) · [Доклады и аналитика](#reports) · [Диссертация](#thesis) · [Переводы](#translations) · [Интервью](#interviews)
 
-[ORCID 0000-0002-7489-3230](https://orcid.org/0000-0002-7489-3230) · [Профиль НИУ ВШЭ](https://www.hse.ru/org/persons/26780297/) · SPIN РИНЦ 9493-3066
+[Скачать BibTeX](assets/salikhov.bib)
+
+[ORCID 0000-0002-7489-3230](https://orcid.org/0000-0002-7489-3230) · [Профиль НИУ ВШЭ](https://www.hse.ru/org/persons/26780297/) · [Google Scholar](https://scholar.google.com/citations?user=aWpZURcAAAAJ&hl=ru) · [РИНЦ · SPIN 9493-3066](https://elibrary.ru/author_profile.asp?authorid=830948) · [ИЭФ](https://fief.ru/about/our-team/our-team_experts/salikhov-marsel-robertovich/)
 
 ## Статьи {#articles}
 
@@ -20,6 +22,28 @@ filters:
 ## Книги и главы {#books}
 
 ::: {#book-items}
+:::
+
+## Доклады и аналитика {#reports}
+
+::: {#report-items}
+:::
+
+## Диссертация {#thesis}
+
+::: {#thesis-items}
+:::
+
+## Переводы статей {#translations}
+
+Оригиналы на русском языке · [Финансовый кризис-2008](#salikhov2008recession) · [Украина](#salikhov2009ukraine)
+
+::: {#translation-items}
+:::
+
+## Интервью в научных журналах {#interviews}
+
+::: {#interview-items}
 :::
 
 [Исследовательские заметки](research.qmd) · [Выступления](talks.qmd) · [Учебник](projects/quant-finance.qmd)
